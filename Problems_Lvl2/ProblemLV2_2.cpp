@@ -13,7 +13,7 @@ int main() {
   cout << "Digite Segundo: " << endl;
   cin >> seg;
 
-  if(hora>=0 && hora<=24){
+  if(hora>=0 && hora<=23 && min<=59 && seg<=59){
     if(hora>=0 && (hora<=5 && min<=59)){
       cout << "Madrugada" << endl;
     }
