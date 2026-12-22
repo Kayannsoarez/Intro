@@ -8,8 +8,8 @@ int main() {
   cin >> H_segundos;
 
   hora = H_segundos/3600;
-	minuto = (H_segundos-(hora*3600))/60;
-	segundos = (H_segundos-(hora*3600)-(minuto*60));
+	minuto = (H_segundos % 3600) / 60;
+	segundos = H_segundos % 60;
 
   cout << "\nHorario: ";
   cout << hora << "h";
