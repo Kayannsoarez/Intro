@@ -3,7 +3,7 @@
 using namespace std;
 
 int main() {
-  short n;
+  unsigned short n;
 
   cout << "Digite o Numero: " << endl;
   cin >> n;
