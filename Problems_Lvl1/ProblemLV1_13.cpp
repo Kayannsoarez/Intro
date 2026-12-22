@@ -1,5 +1,4 @@
 #include <iostream>
-#include <cmath>
 using namespace std;
 
 int main() {
@@ -10,12 +9,12 @@ int main() {
   cin >> letra;
 
   if(letra>='A' && letra<='Z'){
-    convert = letra + pow(2,5);
+    convert = letra ^ (1 << 5);
     cout << "Letra Convertida: " << convert << endl;
 
   }
   if(letra>='a' && letra<='z'){
-    convert = letra - pow(2,5);
+    convert = letra ^ (1 << 5);
     cout << "Letra Convertida: " << convert << endl;
 
   }
