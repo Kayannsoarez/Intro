@@ -12,7 +12,7 @@ int main() {
   cin >> h;
 
   if(r>0 && h>0){
-    V = ((1/3)*M_PI*pow(r,2)*h);
+    V = ((1.0/3)*M_PI*pow(r,2)*h);
     A = (M_PI*r*(r+sqrt(pow(r,2)+pow(h,2))));
 
     cout << "Volume do cone circular reto: " << V << endl;
