@@ -20,7 +20,7 @@ int main() {
   prod = N1*N2;
   cout << "Produto: " << prod << endl;
 
-  if(N2>0){
+  if(N2 != 0){
     div = N1/N2;
     cout << "Divisão: " << div << endl;
 
