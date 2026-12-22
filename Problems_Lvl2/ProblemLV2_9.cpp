@@ -4,7 +4,7 @@ using namespace std;
 
 int main() {
 
-  int Xa, Xb, Xc, Ya, Yb, Yc, Det, A;
+  float Xa, Xb, Xc, Ya, Yb, Yc, Det, A;
 
   cout << "Digite Xa: " << endl;
   cin >> Xa;
