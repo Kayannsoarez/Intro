@@ -2,14 +2,14 @@
 using namespace std;
 
 int main() {
-  int x, y, z;
+  float x, y, z;
 
   cout << "Digite 3 Numeros para Ordenar: " << endl;
   cin >> x;
   cin >> y;
   cin >> z;
 
-  if(x<y && x<z){
+  if(x<=y && x<=z){
     cout << x;
 
     if(y<z){
@@ -26,7 +26,7 @@ int main() {
     }
   }
 
-  if(y<x && y<z){
+  if(y<x && y<=z){
     cout << y;
 
     if(x<z){
